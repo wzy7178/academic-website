@@ -1,0 +1,237 @@
+[
+  {
+    "id": "media",
+    "title": "Quantum-inspired media data processing",
+    "authors": "D. J. Spencer†, Z.-Y. Wei†, X.-H. Yu, Z. Liu, A. V. Gorshkov",
+    "venue": "arXiv:2612.12603",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.12603",
+    "figure": "figure-1.webp"
+  },
+  {
+    "id": "sw-ssb",
+    "title": "Strong-to-Weak Spontaneous Symmetry-Breaking Transitions on a Quantum Processor",
+    "authors": "Z.-Y. Wei†, C. Fechisin, Y.-X. Wang, J. Shah, T.-C. Lu, C.-J. Lin, A. V. Gorshkov",
+    "venue": "arXiv:2610.26229",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.26229",
+    "note": "Fidelity and Rényi-2 correlations reveal a mixed-state symmetry-breaking transition on a superconducting processor.",
+    "figure": "figure-2.webp",
+    "resources": [
+      {
+        "label": "QLab News",
+        "url": "https://qlab.umd.edu/news/160"
+      }
+    ],
+    "theory": "channels"
+  },
+  {
+    "id": "mechanical",
+    "title": "Deterministic and programmable generation of mechanical multipartite entangled states",
+    "authors": "I. Franzen, M.-E. Kern, Q. R. Rahman, I. Kladarić, S. Marti, Y. Chu, Z.-Y. Wei†, M. Fadel†",
+    "venue": "arXiv:2610.18778",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.18778",
+    "figure": "figure-4.webp"
+  },
+  {
+    "id": "trotter",
+    "title": "Ordering-Aware Theory of Trotter Error",
+    "authors": "Z. Liu†, Z.-Y. Wei†, M. Foss-Feig, A. V. Gorshkov, A. M. Childs",
+    "venue": "arXiv:2610.03672",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.03672",
+    "note": "The order of local terms changes the error in a Trotter step. We use the interaction graph to choose more accurate orderings.",
+    "figure": "figure-5.webp",
+    "resources": [
+      {
+        "label": "Accepted talk, QIP 2027",
+        "url": "https://qipconference.org/2027/accepted-papers/#:~:text=Ordering-Aware%20Theory%20of%20Trotter%20Error"
+      }
+    ]
+  },
+  {
+    "id": "symmetry",
+    "title": "Symmetry-preserving quantum compilation",
+    "authors": "M. Mudassar†, Z.-Y. Wei, A. Schuckert, M. J. Lawler, M. J. Gullans, D. Gottesman",
+    "venue": "arXiv:2610.03624",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.03624",
+    "figure": "figure-9.webp"
+  },
+  {
+    "id": "local-probe",
+    "title": "Learning Many-Body Hamiltonians Using a Local Probe",
+    "authors": "S. Liu*, Z. Xu*, A. V. Gorshkov, X. Wu, Y.-X. Wang†, Z.-Y. Wei†",
+    "venue": "arXiv:2610.02157",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.02157",
+    "note": "One measurable qubit suffices to learn the couplings of an extended local Hamiltonian using controlled information transfer.",
+    "figure": "figure-7.webp"
+  },
+  {
+    "id": "channels",
+    "title": "Mixed-state phases induced by power-law quantum channels",
+    "authors": "C. Fechisin†, T.-C. Lu, Z.-Y. Wei†, J. Shah, Y.-X. Wang, A. V. Gorshkov, C.-J. Lin",
+    "venue": "arXiv:2610.00480",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2610.00480",
+    "figure": "figure-8.webp"
+  },
+  {
+    "id": "mitigation",
+    "title": "Probing the Error-Mitigation Threshold with Matrix Product States",
+    "authors": "J. Zhao, Z.-Y. Wei†, M. J. Gullans†",
+    "venue": "arXiv:2609.10929",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2609.10929",
+    "figure": "figure-10.webp"
+  },
+  {
+    "id": "fock",
+    "title": "Fock-state preparation based on amplitude amplification in cavity QED",
+    "authors": "S. Austin, Z.-Y. Wei, K. Srinivasan, A. V. Gorshkov",
+    "venue": "arXiv:2607.14239",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2607.14239",
+    "figure": "figure-12.webp"
+  },
+  {
+    "id": "scaling",
+    "title": "Super-Logarithmic Entanglement Scaling in a Monitored Superconducting Chain",
+    "authors": "R. Guo, Z.-Y. Wei",
+    "venue": "arXiv:2607.07835",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2607.07835",
+    "figure": "figure-15.webp"
+  },
+  {
+    "id": "monitored",
+    "title": "Measurement-enhanced entanglement in a monitored superconducting chain",
+    "authors": "R. Guo, J. Chen†, Z.-Y. Wei†",
+    "venue": "arXiv:2604.04375",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2604.04375",
+    "figure": "figure-14.webp"
+  },
+  {
+    "id": "counterdiabatic",
+    "title": "Weighted Nested Commutators for Scalable Counterdiabatic State Preparation",
+    "authors": "J. Tang, X. Chen†, Z.-Y. Wei†",
+    "venue": "arXiv:2603.25625",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2603.25625",
+    "figure": "figure-16.webp"
+  },
+  {
+    "id": "contraction",
+    "title": "Noise-induced contraction of MPO truncation errors in noisy random circuits and Lindbladian dynamics",
+    "authors": "Z.-Y. Wei†, J. Rajakumar, J. Nelson, Jens Eisert, D. Malz, M. J. Gullans, A. V. Gorshkov",
+    "venue": "arXiv:2603.20400",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2603.20400",
+    "figure": "figure-18.webp"
+  },
+  {
+    "id": "rg80",
+    "title": "Renormalization-group-based preparation of matrix product states on up to 80 qubits",
+    "authors": "M. Scheer, A. Baiardi, E. Bäumer Marty, Z.-Y. Wei, D. Malz",
+    "venue": "arXiv:2510.24681",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2510.24681",
+    "figure": "figure-22.webp"
+  },
+  {
+    "id": "noisy-2d",
+    "title": "Measurement-induced entanglement in noisy 2D random circuits",
+    "authors": "Z.-Y. Wei†, J. Nelson, J. Rajakumar, E. Cruz, A. V. Gorshkov, M. J. Gullans, D. Malz",
+    "venue": "PRX Quantum 7 (2026): 033023",
+    "year": 2026,
+    "url": "https://journals.aps.org/prxquantum/accepted/10.1103/yfzm-5rr6",
+    "note": "Even weak local noise suppresses long-range measurement-induced entanglement in two-dimensional random Clifford circuits.",
+    "figure": "figure-20.webp"
+  },
+  {
+    "id": "parallel",
+    "title": "State preparation with parallel-sequential circuits",
+    "authors": "Z.-Y. Wei†, D. Malz†",
+    "venue": "Quantum 10, 2079 (2026)",
+    "year": 2026,
+    "url": "https://quantum-journal.org/papers/q-2026-04-21-2079/",
+    "figure": "parallel-panel.webp"
+  },
+  {
+    "id": "kondo",
+    "title": "Kondo impurity in an attractive Fermi-Hubbard bath: Equilibrium and dynamics",
+    "authors": "Z.-Y. Wei*, T. Shi*†, J. I. Cirac, E. A. Demler",
+    "venue": "arXiv:2501.05562",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2501.05562",
+    "figure": "figure-21.webp",
+    "note": "A magnetic impurity relaxing in an attractive Fermi-Hubbard bath emits a spin wave. We used non-Gaussian variational states to follow the dynamics."
+  },
+  {
+    "id": "log-depth",
+    "title": "Preparation of matrix product states with log-depth quantum circuits",
+    "authors": "D. Malz*, G. Styliaris*, Z.-Y. Wei*, J.I. Cirac",
+    "venue": "Physical Review Letters 132 (2024): 040404",
+    "year": 2024,
+    "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.132.040404",
+    "note": "For normal matrix product states, logarithmic circuit depth is both sufficient and asymptotically optimal. A later experiment used the algorithm on up to 80 qubits.",
+    "figure": "log-depth-panel.webp",
+    "companion": "rg80",
+    "author_note": "Equal contributors listed alphabetically.",
+    "resources": [
+      {
+        "label": "TQC 2024 talk (video)",
+        "url": "https://www.youtube.com/watch?v=nO2ZAWCGWlw"
+      }
+    ]
+  },
+  {
+    "id": "adiabatic",
+    "title": "Efficient Adiabatic Preparation of Tensor Network States",
+    "authors": "Z.-Y. Wei, D. Malz, J.I. Cirac",
+    "venue": "Physical Review Research 5 (2023): L022037 (Letter)",
+    "year": 2023,
+    "url": "https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.5.L022037",
+    "figure": "adiabatic-panel.webp"
+  },
+  {
+    "id": "peps",
+    "title": "Sequential generation of projected entangled-pair states",
+    "authors": "Z.-Y. Wei*, D. Malz*, J.I. Cirac",
+    "venue": "Physical Review Letters 128.1 (2022): 010607",
+    "year": 2022,
+    "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.128.010607",
+    "note": "A sequential circuit can build two-dimensional plaquette projected entangled-pair states one row at a time.",
+    "figure": "peps-panel.webp"
+  },
+  {
+    "id": "qed",
+    "title": "Generation of photonic tensor network states with circuit QED",
+    "authors": "Z.-Y. Wei†, J.I. Cirac, D. Malz†",
+    "venue": "Physical Review A 105.2 (2022): 022611",
+    "year": 2022,
+    "url": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.105.022611",
+    "figure": "qed-panel.webp"
+  },
+  {
+    "id": "rydberg",
+    "title": "Generation of photonic matrix product states with Rydberg atomic arrays",
+    "authors": "Z.-Y. Wei, D. Malz, A.G. Tudela, J.I. Cirac",
+    "venue": "Physical Review Research 3.2 (2021): 023021",
+    "year": 2021,
+    "url": "https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.3.023021",
+    "figure": "rydberg-panel.webp"
+  },
+  {
+    "id": "coherence",
+    "title": "Directly measuring the degree of quantum coherence using the interference fringes",
+    "authors": "Y.T. Wang, J.S. Tang†, Z.-Y. Wei, S. Yu, Z.J. Ke, X.Y. Xu, C.F. Li†, G.C. Guo",
+    "venue": "Physical Review Letters 118.2 (2017): 020403",
+    "year": 2017,
+    "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.118.020403",
+    "figure": "figure-25.webp"
+  }
+]

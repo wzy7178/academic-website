@@ -1,0 +1,287 @@
+[
+  {
+    "id": "peps",
+    "group": "prepare",
+    "title": "Sequential generation of projected entangled-pair states",
+    "paragraphs": [
+      "We introduce plaquette projected entangled-pair states, a subclass of projected entangled-pair states that encodes important states such as the graph states and topologically ordered states. We provide an efficient scheme to prepare them with the circuit depth that scales with the linear dimension of the system, which is optimal for preparing states with topological order."
+    ],
+    "figures": [
+      "peps-panel.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "adiabatic",
+    "group": "prepare",
+    "title": "Efficient Adiabatic Preparation of Tensor Network States",
+    "paragraphs": [
+      "We discover an adiabatic path that allows preparing short-range correlated tensor network states with evolution time T~ polylog N, which serves as the first deterministic method to create the high-dimensional AKLT states."
+    ],
+    "figures": [
+      "adiabatic-panel.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "log-depth",
+    "group": "prepare",
+    "title": "Preparation of matrix product states with log-depth quantum circuits",
+    "paragraphs": [
+      "We prove that one needs at least a logarithmically growing circuit depth to prepare short-range correlated matrix product states faithfully and develop an algorithm to prepare these matrix product states with such optimal scaling. By further utilizing measurements, we can prepare almost arbitrary matrix product states with circuit depth T=O(log log N), which is exponentially faster than known methods to prepare them."
+    ],
+    "figures": [
+      "log-depth-panel.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "parallel",
+    "group": "prepare",
+    "title": "State preparation with parallel-sequential circuits",
+    "paragraphs": [
+      "We introduce parallel-sequential (PS) circuits, a family of quantum circuit layouts that unify and generalize the brickwall and sequential circuits, which allows the efficient preparation of many-body ground states."
+    ],
+    "figures": [
+      "parallel-panel.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "trotter",
+    "group": "dynamics",
+    "title": "Ordering-Aware Theory of Trotter Error",
+    "paragraphs": [
+      "Building on our previous work on parallel-sequential circuits, where gate ordering strongly affects quantum state preparation, we explore ordering as a degree of freedom in product-formula simulation. We develop an ordering-aware theory of Trotter error that yields dramatically tighter finite-step error bounds and enables efficient graph-theoretic optimization of term ordering. Optimized orderings can substantially reduce Trotter errors, improving product-formula simulations on both quantum and classical computers."
+    ],
+    "figures": [
+      "figure-5.webp",
+      "figure-6.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "kondo",
+    "group": "dynamics",
+    "title": "Kondo impurity in an attractive Fermi-Hubbard bath: Equilibrium and dynamics",
+    "paragraphs": [
+      "The Kondo model and the Hubbard model are two cornerstones in understanding strongly correlated electron systems. However, it is largely unexplored what will happen when a Kondo impurity is coupled to a Hubbard bath. Such a setup is expected to possess rich (non)-equilibrium competitions of charge, magnetic, and superconducting orders, and capture the central behavior of a magnetic impurity coupled to a superconductor.",
+      "We employ the non-Gaussian variational formalism to study the ground-state properties and out-of-equilibrium dynamics when a Kondo impurity couples with 1D and 2D attractive Hubbard bath. We find the ground state exhibits first-order quantum phase transition, and observe a dissipative spin-wave emission during the relaxation dynamics of the impurity. We further examine finite-bias charge transport between two 1D leads connected by the impurity, uncovering a rich phase diagram with intriguing phenomena. These include the dynamical local restoration of U(1) symmetry, the coexistence of AC and DC currents facilitated by partial Kondo screening, and the anomalous enhancement of Kondo DC transport due to superconducting order. These findings explain certain phenomena observed experimentally and provide new theoretical insights for realizing hybrid superfluid-magnetic impurity devices."
+    ],
+    "figures": [
+      "figure-21.webp"
+    ],
+    "caption": "Fig. (a) Kondo impurity in an attractive Hubbard bath. (b) First-order phase transition between the singlet and the doublet ground states. (c) Charge transport dynamics under bias voltage V. (d) Transport dynamical `phase diagram&#x27; with rich behaviors."
+  },
+  {
+    "id": "noisy-2d",
+    "group": "measure",
+    "title": "Measurement-induced entanglement in noisy 2D random circuits",
+    "paragraphs": [
+      "We show that even tiny, constant noise can eliminate long-range, volume-law measurement-induced entanglement in 2D quantum Clifford circuits. This result implies that a tensor-network–based method (designed for generic circuits) can potentially efficiently sample from noisy 2D random Clifford circuits—in polynomial time—(i) throughout the entire sub-logarithmic-depth regime for any fixed noise rate, and (ii) at constant depths for noise rates scaling as p ≈ 1/ log N.",
+      "The results give new insight into how noise constrains quantum entanglement and the complexity of 2D noisy random circuits."
+    ],
+    "figures": [
+      "figure-20.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "monitored",
+    "group": "measure",
+    "title": "Measurement-enhanced entanglement in a monitored superconducting chain",
+    "paragraphs": [
+      "Monitored quantum dynamics has attracted broad interest for revealing fascinating phenomena such as measurement-induced phase transitions (MIPT). A common view in these settings is that local measurements suppress entanglement. We show that in a monitored s-wave superconducting chain, however, the opposite can occur: local measurements can enhance entanglement growth during the dynamics!",
+      "The key mechanism is the competition between superconducting pairing and measurement. Pairing suppresses entanglement growth, while measurements suppress pairing—so increasing the measurement rate can counterintuitively enhance entanglement growth."
+    ],
+    "figures": [
+      "figure-14.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "scaling",
+    "group": "measure",
+    "title": "Super-Logarithmic Entanglement Scaling in a Monitored Superconducting Chain",
+    "paragraphs": [
+      "Using exact numerics and analytical nonlinear sigma-model (NLSM) calculations, we show that at small but finite measurement rates, the steady-state entanglement exhibits an unusual super-logarithmic scaling, S(L) = O(log<sup>2</sup> L)."
+    ],
+    "figures": [
+      "figure-15.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "local-probe",
+    "group": "learning",
+    "title": "Learning Many-Body Hamiltonians Using a Local Probe",
+    "paragraphs": [
+      "Can an extended quantum system be learned through only a local measurement interface? We show that a single measurable qubit suffices to reconstruct all O(N) parameters of a general local Hamiltonian, while retaining Heisenberg-limited precision and near-optimal scaling with system size. Our protocol combines parallel information encoding with QSP-designed robust information transfer through unknown interactions, establishing a scalable route to learning many-body dynamics through local access alone."
+    ],
+    "figures": [
+      "figure-7.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "sw-ssb",
+    "group": "measure",
+    "title": "Strong-to-Weak Spontaneous Symmetry-Breaking Transitions on a Quantum Processor",
+    "paragraphs": [
+      "We experimentally resolve finite-size critical signatures of a strong-to-weak spontaneous symmetry-breaking (SW-SSB) transition on superconducting quantum processors. By measuring nonlinear fidelity and Rényi-2 correlations, we observe finite-size crossings and scaling collapses, map transition boundaries across different noise parameters, and reveal signatures of mixed-state symmetry-protected topological (SPT) order. An efficient quantum-classical measurement protocol enables the reconstruction of these observables across different noise parameters from the same quantum data. These results offer a new experimental perspective on how decoherence reshapes quantum order and phase transitions in mixed quantum matter."
+    ],
+    "figures": [
+      "figure-2.webp",
+      "figure-3.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "media",
+    "group": "related",
+    "title": "Quantum-inspired media data processing",
+    "paragraphs": [
+      "We investigate tensor networks as a unified quantum-inspired framework for representing and processing audio and video data. We use entanglement entropy to characterize data compressibility and employ matrix product states and matrix product operators (MPO) to perform audio denoising, audio retrieval, temporal shift identification, and video spatiotemporal alignment directly in compressed representations. This framework offers an alternative to conventional signal processing methods and has potential applications in efficient audio and video data loading onto quantum computers."
+    ],
+    "figures": [
+      "figure-1.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "mechanical",
+    "group": "prepare",
+    "title": "Deterministic and programmable generation of mechanical multipartite entangled states",
+    "paragraphs": [
+      "We demonstrate the coherent, deterministic, and programmable preparation of multipartite entangled states in a mechanical resonator. Combining sequential matrix product state generation with quantum optimal control, we prepare W, GHZ, and cluster states and certify genuine multipartite entanglement among up to four phonon modes. We further demonstrate an application in sensing spatially correlated noise using complementary W- and GHZ-state coherences. This work explores the potential of mechanical modes for quantum many-body information processing and entanglement-based sensing."
+    ],
+    "figures": [
+      "figure-4.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "channels",
+    "group": "measure",
+    "title": "Mixed-state phases induced by power-law quantum channels",
+    "paragraphs": [
+      "Long-range noise enables mixed-state physics inaccessible to finite-depth local quantum channels in 1D. We show that power-law dephasing drives a finite-noise-strength transition to strong-to-weak spontaneous symmetry breaking (SW-SSB), yielding a rich phase diagram containing trivial, mixed SPT, and SW-SSB phases. We further identify an unusual mixed SPT phase that retains two logical qubits despite vanishing conventional string order, and connect the loss of this logical information to the onset of SW-SSB through a mapping to classical long-range statistical mechanics."
+    ],
+    "figures": [
+      "figure-8.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "symmetry",
+    "group": "dynamics",
+    "title": "Symmetry-preserving quantum compilation",
+    "paragraphs": [
+      "Standard fault-tolerant compilation can break continuous symmetries even when the target dynamics preserves them. We develop a symmetry-preserving compilation framework for SU(2)-symmetric dynamics using measurement and feed-forward. For the Heisenberg model, preserving symmetry recovers the correct spin-transport behavior while substantially reducing the resources required to reproduce the correct physics, demonstrating that the structure of compilation errors can matter as much as their magnitude."
+    ],
+    "figures": [
+      "figure-9.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "mitigation",
+    "group": "measure",
+    "title": "Probing the Error-Mitigation Threshold with Matrix Product States",
+    "paragraphs": [
+      "We study when quantum error mitigation (QEM) remains reliable despite imperfect knowledge of noise. By mapping the problem to a statistical-physics model and developing an method based on matrix product states for large-scale simulations, we uncover a sharp threshold: QEM remains stable when the noise-model mismatch is small, but breaks down when it becomes too large. Our approach makes it possible to reveal this “phase-transition” behavior in large 2D quantum architectures."
+    ],
+    "figures": [
+      "figure-10.webp",
+      "figure-11.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "fock",
+    "group": "prepare",
+    "title": "Fock-state preparation based on amplitude amplification in cavity QED",
+    "paragraphs": [
+      "We bring Grover-style amplitude amplification to coherent control in cavity QED, enabling more efficient preparation of traveling single photons and nonclassical cavity states. Our protocols provide quadratic improvements in preparation length, can reduce intrinsic cavity-loss errors, and extend to Fock and NOON states."
+    ],
+    "figures": [
+      "figure-12.webp",
+      "figure-13.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "counterdiabatic",
+    "group": "prepare",
+    "title": "Weighted Nested Commutators for Scalable Counterdiabatic State Preparation",
+    "paragraphs": [
+      "Counter-diabatic driving relies on the adiabatic gauge potential (AGP), but the exact AGP is usually hard to compute and implement. We introduce a new variational ansatz, the weighted nested-commutator (WNC) ansatz, which assigns independent parameters to local terms and greatly improves expressiveness over the standard NC approach. With an efficient local optimization method, WNC enables faster large-scale quantum state preparation, including 1D many-body systems with up to 1000 qubits and the 2D AKLT state on a hexagonal lattice, underscoring the promise of CD driving for scalable quantum state preparation."
+    ],
+    "figures": [
+      "figure-16.webp",
+      "figure-17.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "contraction",
+    "group": "measure",
+    "title": "Noise-induced contraction of MPO truncation errors in noisy random circuits and Lindbladian dynamics",
+    "paragraphs": [
+      "Matrix product operators (MPOs) are widely used to simulate mixed-state quantum systems, yet MPO-based algorithms have long lacked controllable upper bounds on the trace-norm (L_1) error, limiting their applicability. We study MPO simulation errors for noisy 1D random quantum circuits and Lindblad dynamics, and find that the simulation error contracts exponentially under noisy evolution. This leads to an empirical error bound that is exponentially tighter than existing bounds, which in turn suggests that MPO methods may efficiently (i) sample from the evolved states of one-dimensional random quantum circuits with non-unital noise, and (ii) sample from the steady states of one-dimensional Lindbladian dynamics."
+    ],
+    "figures": [
+      "figure-18.webp",
+      "figure-19.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "rg80",
+    "group": "prepare",
+    "title": "Renormalization-group-based preparation of matrix product states on up to 80 qubits",
+    "paragraphs": [
+      "We experimentally realized the RG algorithm [Malz*, Styliaris*, ZYW* (alphabetical order), Cirac. PRL (2024)] on a superconducting quantum processor — preparing symmetry-protected topologically (SPT) ordered states with up to 80 qubits. This demonstrates how the RG algorithm enables large-scale preparation of entangled quantum states on near-term devices."
+    ],
+    "figures": [
+      "figure-22.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "rydberg",
+    "group": "prepare",
+    "title": "Generation of photonic matrix product states with Rydberg atomic arrays",
+    "paragraphs": [
+      "We design an efficient light-matter interface using sub-wavelength Rydberg atomic arrays to prepare optical photonic matrix product states in free space."
+    ],
+    "figures": [
+      "rydberg-panel.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "qed",
+    "group": "prepare",
+    "title": "Generation of photonic tensor network states with circuit QED",
+    "paragraphs": [
+      "We use a circuit QED system to prepare microwave photonic matrix product states and projected entangled-pair states."
+    ],
+    "figures": [
+      "qed-panel.webp"
+    ],
+    "caption": ""
+  },
+  {
+    "id": "coherence",
+    "group": "measure",
+    "title": "Directly measuring the degree of quantum coherence using the interference fringes",
+    "paragraphs": [
+      "We develop a method to measure quantum coherence directly using its most essential behavior—the interference fringes. The ancilla states are mixed into the target state with various ratios, and the minimal ratio that makes the interference fringes of the “mixed state” vanish is taken as the quantity of coherence. We also use the witness observable to witness coherence, and the optimal witness constitutes another direct method to measure coherence. For comparison, we perform tomography and calculate the L1 norm of coherence, which coincides with the results of the other two methods in our situation and shows the effectiveness of our method."
+    ],
+    "figures": [
+      "figure-25.webp"
+    ],
+    "caption": ""
+  }
+]

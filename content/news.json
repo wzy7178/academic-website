@@ -1,0 +1,82 @@
+[
+  {
+    "date": "Nov 2026",
+    "title": "Our paper on how gate ordering affects Trotter error was accepted for a talk at QIP 2027.",
+    "home": true,
+    "inline_label": "QIP 2027",
+    "inline_url": "https://qipconference.org/2027/accepted-papers/#:~:text=Ordering-Aware%20Theory%20of%20Trotter%20Error"
+  },
+  {
+    "date": "Dec 2026",
+    "paper": "media",
+    "title": "We used tensor networks to denoise audio and align video sequences directly in their compressed representations."
+  },
+  {
+    "date": "Nov 2026",
+    "title": "I gave an invited talk at Google Quantum AI.",
+    "home": true
+  },
+  {
+    "date": "Oct 2026",
+    "title": "On a superconducting processor, we observed finite-size signatures of strong-to-weak symmetry breaking.",
+    "paper": "sw-ssb",
+    "link": "https://qlab.umd.edu/news/160",
+    "label": "QLab coverage",
+    "home": true
+  },
+  {
+    "date": "Oct 2026",
+    "paper": "mechanical",
+    "title": "We prepared W, GHZ, and cluster states in a mechanical resonator and certified entanglement among up to four phonon modes."
+  },
+  {
+    "date": "Oct 2026",
+    "paper": "trotter",
+    "title": "We showed how the ordering of local terms affects Trotter error and used the interaction graph to find more accurate orderings."
+  },
+  {
+    "date": "Oct 2026",
+    "paper": "local-probe",
+    "title": "We developed a protocol to learn the couplings of a local many-body Hamiltonian by measuring just one qubit."
+  },
+  {
+    "date": "Oct 2026",
+    "paper": "channels",
+    "title": "We found that power-law dephasing can drive a one-dimensional system into a mixed-state phase with strong-to-weak symmetry breaking."
+  },
+  {
+    "date": "Oct 2026",
+    "title": "I gave an invited talk at the University of Chicago."
+  },
+  {
+    "date": "Sep 2026",
+    "paper": "mitigation",
+    "title": "We found a threshold for how accurately a noise model must describe a device for quantum error mitigation to remain stable."
+  },
+  {
+    "date": "May 2026",
+    "title": "Our team received a UMD Invention of the Year Award for TOPAI, a photonic architecture for optical computing.",
+    "link": "https://rqs.umd.edu/news/hafezi-part-winning-team-umd-invention-year-competition",
+    "label": "UMD story",
+    "home": true
+  },
+  {
+    "date": "Apr 2026",
+    "paper": "monitored",
+    "title": "In a monitored superconducting chain, local measurements can weaken pairing and allow entanglement to grow faster."
+  },
+  {
+    "date": "Mar 2026",
+    "paper": "counterdiabatic",
+    "title": "We assigned independent weights to local terms in counterdiabatic driving and tested the resulting state-preparation protocols on chains of up to 1,000 qubits."
+  },
+  {
+    "date": "Mar 2026",
+    "paper": "contraction",
+    "title": "We found that noise can contract the truncation errors that accumulate in matrix product operator simulations of quantum dynamics."
+  },
+  {
+    "date": "2026",
+    "title": "I received a QuICS Seed Grant as principal investigator."
+  }
+]

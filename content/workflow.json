@@ -1,0 +1,127 @@
+[
+  {
+    "id": "prepare",
+    "title": "State preparation",
+    "formula": "|ψ₀⟩ = U<sub>prep</sub> |0⟩<sup>⊗N</sup>",
+    "selected": [
+      "peps",
+      "log-depth"
+    ],
+    "step": "1",
+    "subtopics": [
+      {
+        "title": "Digital circuits",
+        "papers": [
+          "peps",
+          "log-depth",
+          "rg80",
+          "parallel"
+        ],
+        "id": "digital-circuits"
+      },
+      {
+        "title": "Continuous evolution",
+        "papers": [
+          "adiabatic",
+          "counterdiabatic"
+        ],
+        "id": "continuous-evolution"
+      },
+      {
+        "title": "Hybrid quantum systems",
+        "papers": [
+          "rydberg",
+          "qed",
+          "fock",
+          "mechanical"
+        ],
+        "id": "hybrid-quantum-systems"
+      }
+    ],
+    "intro": "A simulation begins with a choice of quantum state. Preparing that state can be demanding when distant particles need to share entanglement. I study how to build those correlations with sequences of gates or by varying interactions continuously. In hybrid devices, I design the protocol around the coupling between atoms and light, or between qubits and mechanical vibrations."
+  },
+  {
+    "id": "dynamics",
+    "title": "Hamiltonian dynamics",
+    "formula": "|ψ(t)⟩ = e<sup>−iHt</sup> |ψ₀⟩",
+    "selected": [
+      "trotter",
+      "kondo"
+    ],
+    "step": "2",
+    "subtopics": [
+      {
+        "title": "Dynamical phenomena",
+        "papers": [
+          "kondo"
+        ],
+        "id": "dynamical-phenomena"
+      },
+      {
+        "title": "Compiling dynamics",
+        "papers": [
+          "trotter",
+          "symmetry"
+        ],
+        "id": "compiling-dynamics"
+      }
+    ],
+    "intro": "How does a disturbance travel through a system of interacting particles? I study how an impurity exchanges spin with its surroundings and how to reproduce that motion on a digital simulator. There, even the order of the gates can change the dynamics we predict."
+  },
+  {
+    "id": "measure",
+    "title": "Measurement and noise",
+    "formula": "p(s | t) = |⟨s|ψ(t)⟩|<sup>2</sup>",
+    "selected": [
+      "noisy-2d",
+      "sw-ssb"
+    ],
+    "step": "3",
+    "subtopics": [
+      {
+        "title": "Monitored and noisy dynamics",
+        "papers": [
+          "noisy-2d",
+          "monitored",
+          "scaling",
+          "contraction",
+          "mitigation",
+          "coherence"
+        ],
+        "id": "monitored-and-noisy-dynamics"
+      },
+      {
+        "title": "Mixed-state phases of matter",
+        "papers": [
+          "channels",
+          "sw-ssb"
+        ],
+        "id": "mixed-state-phases-of-matter"
+      }
+    ],
+    "intro": "Measuring a quantum system can change the correlations we hope to observe. Noise can reshape them too. I study how entanglement develops under repeated measurements and which forms of order survive, or emerge, when a system loses coherence."
+  },
+  {
+    "id": "learning",
+    "title": "Learning from data",
+    "selected": [
+      "local-probe"
+    ],
+    "step": "4",
+    "subtopics": [
+      {
+        "title": "Learning with a local probe",
+        "papers": [
+          "local-probe"
+        ],
+        "id": "learning-with-a-local-probe"
+      }
+    ],
+    "intro": "An experiment gives us measurement outcomes, while the interactions that produced them may be unknown. I study how much we can learn about those interactions when we can control and measure only a small part of the system."
+  },
+  {
+    "id": "related",
+    "title": "Other projects",
+    "selected": []
+  }
+]

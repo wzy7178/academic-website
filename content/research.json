@@ -202,7 +202,7 @@
     "group": "measure",
     "title": "Probing the Error-Mitigation Threshold with Matrix Product States",
     "paragraphs": [
-      "We study when quantum error mitigation (QEM) remains reliable despite imperfect knowledge of noise. By mapping the problem to a statistical-physics model and developing an method based on matrix product states for large-scale simulations, we uncover a sharp threshold: QEM remains stable when the noise-model mismatch is small, but breaks down when it becomes too large. Our approach makes it possible to reveal this “phase-transition” behavior in large 2D quantum architectures."
+      "We study when quantum error mitigation (QEM) remains reliable despite imperfect knowledge of noise. By mapping the problem to a statistical-physics model and developing a method based on matrix product states for large-scale simulations, we uncover a sharp threshold: QEM remains stable when the noise-model mismatch is small, but breaks down when it becomes too large. Our approach makes it possible to reveal this “phase-transition” behavior in large 2D quantum architectures."
     ],
     "figures": [
       "figure-10.webp",

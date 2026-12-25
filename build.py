@@ -36,7 +36,7 @@ AUTHOR_KEY = '<small class="author-key">' + ' &nbsp; '.join(
 ) + '</small>' 
 
 
-def citation(p):
+def citation(p, research_path):
     names = []
     for author in p["authors"].split(", "):
         name = author.rstrip("*†")
@@ -44,20 +44,24 @@ def citation(p):
         formatted = '<strong class="self-author" title="Zhi-Yuan Wei">ZYW</strong>' if name == "Z.-Y. Wei" else escape(name)
         if symbols:
             formatted += "".join(role_mark(symbol) for symbol in symbols)
+        if name == "Z.-Y. Wei" and p.get("alphabetical_cofirst"):
+            formatted += f'&nbsp;<small>({role_mark("*")}: alphabetical order)</small>'
         names.append(formatted)
-    note = escape(p.get("author_note", ""))
     metadata = [escape(p["venue"])]
     for resource in p.get("resources", []):
         label = resource["label"]
         metadata.append(link(resource["url"], label) if resource.get("url") else escape(label))
-    return f'<div class="byline">{", ".join(names)} <small>{note}</small></div><small class="venue">{" · ".join(metadata)}</small>'
+    if "theory" in p:
+        theory = papers[p["theory"]]
+        metadata.append(link(research_path + "#project-" + theory["id"], f'Related theory paper ({theory["venue"]})'))
+    return f'<div class="byline">{", ".join(names)}</div><small class="venue">{" · ".join(metadata)}</small>'
 
 
-def results_and_figures(key):
+def results_and_figures(key, base="../"):
     story = stories[key]
     paragraphs = ''.join(f'<p>{text}</p>' for text in story["paragraphs"])
     images = ''.join(
-        f'<a href="../figures/{name}"><img loading="lazy" src="../figures/{name}" '
+        f'<a href="{base}figures/{name}"><img loading="lazy" src="{base}figures/{name}" '
         f'alt="Figure {number} from {escape(story["title"])}"></a>'
         for number, name in enumerate(story["figures"], 1)
     )
@@ -67,7 +71,7 @@ def results_and_figures(key):
 
 def research_paper(key):
     p = papers[key]
-    return f'<article class="topic-paper" id="project-{key}">{paper_figure(p, "../")}<div>{link(p["url"], p["title"])}{citation(p)}</div>{results_and_figures(key)}</article>'
+    return f'<article class="topic-paper" id="project-{key}">{paper_figure(p, "../")}<div>{link(p["url"], p["title"])}{citation(p, "")}</div>{results_and_figures(key)}</article>'
 
 
 def updates(items):
@@ -95,6 +99,13 @@ def step_label(group):
     return f'<span class="step-label">{group["step"]}</span> ' if "step" in group else ""
 
 
+WORKFLOW_DESCRIPTION = (
+    "In a typical quantum simulation, an initial state is prepared, the system evolves, "
+    "and measurements yield data. Noise can affect all three steps. "
+    "The data are then analyzed to learn about the underlying physics."
+)
+
+
 def workflow_map():
     nodes = []
     for group in groups:
@@ -102,10 +113,9 @@ def workflow_map():
             continue
         gid = group["id"]
         title = "Measurement" if gid == "measure" else group["title"]
-        label = escape(title)
-        formula = f'<em>{group["formula"]}</em>' if "formula" in group else ""
-        nodes.append(f'<div class="map-stage {gid}">{step_label(group)}<span>{label}</span>{formula}</div>')
-    nodes.append(f'<div class="noise-channel"><span>Noise</span><em>ρ ↦ ℰ(ρ)</em></div>')
+        label = link("research/index.html#" + gid, title)
+        nodes.append(f'<div class="map-stage {gid}">{step_label(group)}<span>{label}</span></div>')
+    nodes.append(f'<div class="noise-channel"><span><a href="research/index.html#measure">Noise</a></span></div>')
     return '<div class="simulation-map" role="group" aria-label="Quantum simulation workflow">' + ''.join(nodes) + '</div>'
 
 
@@ -131,24 +141,29 @@ def homepage():
         entries = []
         for key in group["selected"]:
             p = papers[key]
-            theory = link(papers[p["theory"]]["url"], "Theory paper") if "theory" in p else ""
-            entries.append(f'''<li class="illustrated">{paper_figure(p, "")}<div><a href="research/index.html#project-{key}">{escape(p["title"])}</a>
-{citation(p)}{theory}</div></li>''')
+            entries.append(f'''<li class="illustrated">{paper_figure(p, "")}<div>{link(p["url"], p["title"])}
+{citation(p, "research/index.html")}{results_and_figures(key, base="")}</div></li>''')
         panels.append(f'<section class="work-row" data-theme="{group["id"]}"><h3>{step_label(group)}{title}</h3><ul>{"".join(entries)}</ul></section>')
     return f'''<section class="profile"><img src="portrait.webp" alt="Zhi-Yuan Wei" width="1176" height="1500">
 <div><h1>Zhi-Yuan Wei <span lang="zh">魏志远</span></h1>
-<p>I develop theory and algorithms for quantum simulation. I’m a postdoctoral associate at the University of Maryland, where I work with Alexey Gorshkov at the Joint Quantum Institute (JQI) and the Joint Center for Quantum Information and Computer Science (QuICS). I also go by Julian.</p>
+<p>I develop <strong>theory and algorithms for quantum simulation</strong>. I’m a postdoctoral associate at the University of Maryland, where I work with Alexey Gorshkov at the Joint Quantum Institute (JQI) and the Joint Center for Quantum Information and Computer Science (QuICS). I also go by Julian.</p>
 
 <p>I did my PhD with Ignacio Cirac at the Max Planck Institute of Quantum Optics and the Technical University of Munich.</p>
 <p class="contact">{link(email,"zywei@umd.edu")} · {link(scholar,"Google Scholar")} · {link("https://www.linkedin.com/in/zhi-yuan-wei-049ba6ab/","LinkedIn")} · {link("cv.pdf","CV (PDF)")} · {link("#news","News")}</p></div></section>
 <section id="news"><h2>Selected news</h2>{updates([item for item in news if item.get("home")])}<details class="news-history"><summary>More updates</summary>{updates([item for item in news if not item.get("home")])}</details></section>
-<section class="core-question"><h2>How can we design more efficient quantum simulations?</h2>
-<p>A quantum simulator uses one controllable quantum system to study another. It lets us follow dynamics that are difficult to calculate on a classical computer. On today’s devices, noise limits how far we can follow that evolution, making efficient simulation design essential.</p>
-<p>I develop theory and design algorithms for the full quantum simulation workflow. My goal is to make quantum simulations <strong>more efficient, reliable, and intelligent</strong>.</p>
-<p>Some of these methods also apply to quantum computing, sensing, and error correction.</p></section>
-<section id="workflow"><h2>The quantum simulation workflow</h2><p>My research is organized around the quantum simulation workflow.</p>{workflow_map()}
+<section class="core-question" aria-labelledby="motivation">
+<h2 id="motivation">What drives my research</h2>
+<p>Many of the most important open questions in physics and chemistry hinge on understanding how quantum particles behave collectively. As they interact, they can become so entangled that even the most powerful classical computers struggle to follow their evolution. Quantum simulation offers a way to study these dynamics in the lab by using one controllable quantum system to mimic another.</p>
+<p>But quantum simulation faces a major challenge of its own. Noise in today’s devices can overwhelm the signal before the phenomenon of interest has time to develop. While experimentalists work to reduce that noise, the limited time available raises a question for theorists like me.</p>
+<p class="research-question"><strong>How can we make quantum simulations as efficient as possible?</strong></p>
+<p>I approach this question by developing theory and algorithms for every stage of the <a href="#workflow">quantum simulation workflow</a> shown below. My goal is to make quantum simulations <strong>more efficient, reliable, and intelligent</strong>. Some of the ideas we develop along the way also turn out to be useful in quantum computing, networking, sensing, and error correction.</p>
 </section>
-<section id="selected"><h2>Selected work</h2>{AUTHOR_KEY}{"".join(panels)}</section>
+<section id="workflow">
+<h2>The quantum simulation workflow</h2>
+<p>{WORKFLOW_DESCRIPTION}</p>
+{workflow_map()}
+</section>
+<section id="selected"><div class="section-heading"><h2>Selected work</h2><a href="research/index.html">All research by topic →</a></div>{AUTHOR_KEY}{"".join(panels)}</section>
 '''
 
 
@@ -229,7 +244,7 @@ def research():
             sections.append('<span id="noise"></span>')
         intro = f'<p class="theme-intro">{escape(group["intro"])}</p>' if "intro" in group else ""
         sections.append(f'<section class="group research-theme" data-theme="{group["id"]}" id="{group["id"]}"><h2>{step_label(group)}{escape(group["title"])}</h2>{intro}{"".join(topics)}</section>')
-    return f'<script defer src="../research.js"></script><h1>Research</h1><p class="research-intro">My research spans the full quantum simulation workflow. The four sections below follow a simulation from the preparation of the initial state to the interpretation of measurement data.</p><p>My publication list is on {link(scholar, "Google Scholar")}. You can also {link("../publications/index.html", "browse by year")}.</p>{research_directory()}{AUTHOR_KEY}'  + ''.join(sections)
+    return f'<script defer src="../research.js"></script><h1>Research</h1><p class="research-intro">I organize my research around the quantum simulation workflow. {WORKFLOW_DESCRIPTION}</p><p>My publication list is on {link(scholar, "Google Scholar")}. You can also browse {link("../publications/index.html", "publications by year")}.</p>{research_directory()}{AUTHOR_KEY}'  + ''.join(sections)
 
 
 def publications():
@@ -252,7 +267,7 @@ def publications():
             if "companion" in p:
                 companion = link(papers[p["companion"]]["url"], "80-qubit experiment")
             rows.append(f'''<article class="paper illustrated" id="{key}">{paper_figure(p, "../")}<div id="paper-{key}">
-{link(p["url"],p["title"])}{citation(p)}<small>{companion}</small>{results_and_figures(key)}</div></article>''')
+{link(p["url"],p["title"])}{citation(p, "../research/index.html")}<small>{companion}</small>{results_and_figures(key)}</div></article>''')
         rows.append('</section>')
     return ''.join(rows)
 
@@ -268,8 +283,9 @@ def page(slug, title, body):
     # Every page shares the same header: name on the left, navigation on the right.
     brand = link(base+"index.html", "Zhi-Yuan Wei", "brand")
     desc = "Zhi-Yuan (Julian) Wei’s research on quantum simulation, from state preparation and quantum dynamics to measurement, noise, and inference from data."
+    page_title = f"{title} · Zhi-Yuan Wei" if slug else f"Zhi-Yuan Wei · {title}"
     html = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{escape(title)} · Zhi-Yuan Wei</title><meta name="description" content="{desc}"><link rel="stylesheet" href="{base}style.css"></head>
+<title>{escape(page_title)}</title><meta name="description" content="{desc}"><link rel="stylesheet" href="{base}style.css"></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="bar">{brand}<nav aria-label="Main navigation">{''.join(nav)}</nav></div></header>
 <main id="main" class="{'inner' if slug else 'home'}">{body}</main><footer><span>Zhi-Yuan (Julian) Wei · University of Maryland</span><div>{link(email,"Email")}{link(scholar,"Google Scholar")}</div></footer></body></html>'''
     target = OUT / slug
@@ -279,7 +295,7 @@ def page(slug, title, body):
 
 def build():
     shutil.copytree(ROOT / "public", OUT, dirs_exist_ok=True)
-    page("", "Quantum many-body research", homepage())
+    page("", "Quantum simulation", homepage())
     page("research", "Research", research())
     page("activities", "Academic activities", activities())
     page("publications", "Publications", publications())

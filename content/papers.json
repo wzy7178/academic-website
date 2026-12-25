@@ -30,10 +30,6 @@
       {
         "label": "QLab News",
         "url": "https://qlab.umd.edu/news/160"
-      },
-      {
-        "label": "UMD seminar",
-        "url": "https://talks.cs.umd.edu/talks/4772"
       }
     ],
     "theory": "channels"
@@ -197,7 +193,7 @@
     "note": "For normal matrix product states, logarithmic circuit depth is both sufficient and asymptotically optimal. A later experiment used the algorithm on up to 80 qubits.",
     "figure": "log-depth-panel.webp",
     "companion": "rg80",
-    "author_note": "Equal contributors listed alphabetically.",
+    "alphabetical_cofirst": true,
     "resources": [
       {
         "label": "TQC 2024 talk (video)",

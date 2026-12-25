@@ -2,7 +2,6 @@
   {
     "id": "prepare",
     "title": "State preparation",
-    "formula": "|ψ₀⟩ = U<sub>prep</sub> |0⟩<sup>⊗N</sup>",
     "selected": [
       "peps",
       "log-depth"
@@ -38,12 +37,11 @@
         "id": "hybrid-quantum-systems"
       }
     ],
-    "intro": "Preparing a quantum state is often the first step in a simulation and a basic task across quantum technologies. I study how to prepare entangled states efficiently using digital circuits and analog evolution, and how to create entanglement among photons or phonons in hybrid systems."
+    "intro": "Preparing a quantum state is often the first step in a quantum simulation and a basic task across quantum technologies. I study how to prepare entangled states efficiently using digital circuits and analog evolution, and how to create entanglement among photons or phonons in hybrid systems."
   },
   {
     "id": "dynamics",
     "title": "Quantum dynamics",
-    "formula": "|ψ(t)⟩ = e<sup>−iHt</sup> |ψ₀⟩",
     "selected": [
       "trotter",
       "kondo"
@@ -71,7 +69,6 @@
   {
     "id": "measure",
     "title": "Measurement and noise",
-    "formula": "p(s | t) = |⟨s|ψ(t)⟩|<sup>2</sup>",
     "selected": [
       "noisy-2d",
       "sw-ssb"

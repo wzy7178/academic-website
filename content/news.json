@@ -1,17 +1,17 @@
 [
   {
     "date": "Dec 2026",
-    "title": "Two of our projects received RQS Seed Awards for 2027.",
-    "home": true,
-    "inline_label": "RQS Seed Awards",
-    "inline_url": "activities/index.html#funding"
-  },
-  {
-    "date": "2027",
     "title": "Our paper on gate ordering and Trotter error was accepted for a talk at QIP 2027 and will be featured in an invited talk at the 2027 APS Global Physics Summit.",
     "home": true,
     "inline_label": "gate ordering and Trotter error",
     "inline_url": "research/index.html#project-trotter"
+  },
+  {
+    "date": "Dec 2026",
+    "title": "Two of our projects received RQS Seed Awards for 2027.",
+    "home": true,
+    "inline_label": "RQS Seed Awards",
+    "inline_url": "activities/index.html#funding"
   },
   {
     "date": "Dec 2026",

@@ -216,7 +216,11 @@ def research():
     for group in groups:
         topics = []
         for topic in group.get("subtopics", []):
-            entries = ''.join(research_paper(key) for key in topic["papers"])
+            legacy = topic.get("legacy_ids", {})
+            entries = ''.join(
+                (f'<span id="{escape(legacy[key])}"></span>' if key in legacy else '') + research_paper(key)
+                for key in topic["papers"]
+            )
             topics.append(f'''<section class="subtopic" id="{topic["id"]}"><h3>{escape(topic["title"])}</h3>
 {entries}</section>''')
         if not topics:

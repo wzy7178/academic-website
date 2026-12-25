@@ -109,25 +109,18 @@
     "step": "4",
     "subtopics": [
       {
-        "title": "Hamiltonian learning",
+        "title": "Quantum learning and sensing",
         "papers": [
-          "local-probe"
-        ],
-        "id": "learning-with-a-local-probe"
-      },
-      {
-        "title": "Quantum sensing",
-        "papers": [
-          "sensor-networks"
-        ],
-        "id": "quantum-sensing"
-      },
-      {
-        "title": "Quantum state characterization",
-        "papers": [
+          "local-probe",
+          "sensor-networks",
           "coherence"
         ],
-        "id": "quantum-state-characterization"
+        "id": "quantum-learning-and-sensing",
+        "legacy_ids": {
+          "local-probe": "learning-with-a-local-probe",
+          "sensor-networks": "quantum-sensing",
+          "coherence": "quantum-state-characterization"
+        }
       }
     ],
     "intro": "What can measurement data tell us about a quantum system? I study how to identify the interactions that govern its dynamics and characterize the states it produces. In quantum sensing, I ask how precisely we can estimate a physical quantity from those measurements."

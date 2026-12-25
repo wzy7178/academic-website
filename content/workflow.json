@@ -20,7 +20,7 @@
         "id": "digital-circuits"
       },
       {
-        "title": "Continuous evolution",
+        "title": "Analog evolution",
         "papers": [
           "adiabatic",
           "counterdiabatic"
@@ -28,7 +28,7 @@
         "id": "continuous-evolution"
       },
       {
-        "title": "Hybrid quantum systems",
+        "title": "Photons and phonons",
         "papers": [
           "rydberg",
           "qed",
@@ -38,11 +38,11 @@
         "id": "hybrid-quantum-systems"
       }
     ],
-    "intro": "A simulation begins with a choice of quantum state. Preparing that state can be demanding when distant particles need to share entanglement. I study how to build those correlations with sequences of gates or by varying interactions continuously. In hybrid devices, I design the protocol around the coupling between atoms and light, or between qubits and mechanical vibrations."
+    "intro": "Preparing a quantum state is often the first step in a simulation and a basic task across quantum technologies. I study how to prepare entangled states efficiently using digital circuits and analog evolution, and how to create entanglement among photons or phonons in hybrid systems."
   },
   {
     "id": "dynamics",
-    "title": "Hamiltonian dynamics",
+    "title": "Quantum dynamics",
     "formula": "|ψ(t)⟩ = e<sup>−iHt</sup> |ψ₀⟩",
     "selected": [
       "trotter",
@@ -66,7 +66,7 @@
         "id": "compiling-dynamics"
       }
     ],
-    "intro": "How does a disturbance travel through a system of interacting particles? I study how an impurity exchanges spin with its surroundings and how to reproduce that motion on a digital simulator. There, even the order of the gates can change the dynamics we predict."
+    "intro": "Following the dynamics of many interacting particles can quickly overwhelm classical computers. This makes quantum dynamics a promising setting for quantum advantage. I study the collective phenomena that emerge as quantum systems evolve and how to compile that evolution into operations a quantum device can perform."
   },
   {
     "id": "measure",
@@ -85,8 +85,7 @@
           "monitored",
           "scaling",
           "contraction",
-          "mitigation",
-          "coherence"
+          "mitigation"
         ],
         "id": "monitored-and-noisy-dynamics"
       },
@@ -99,25 +98,39 @@
         "id": "mixed-state-phases-of-matter"
       }
     ],
-    "intro": "Measuring a quantum system can change the correlations we hope to observe. Noise can reshape them too. I study how entanglement develops under repeated measurements and which forms of order survive, or emerge, when a system loses coherence."
+    "intro": "Measurement and noise both shape how a quantum simulation unfolds. I study how they change the dynamics of many-body systems and what new phases of matter can emerge when a quantum system interacts with its environment."
   },
   {
     "id": "learning",
-    "title": "Learning from data",
+    "title": "Inference from data",
     "selected": [
       "local-probe"
     ],
     "step": "4",
     "subtopics": [
       {
-        "title": "Learning with a local probe",
+        "title": "Hamiltonian learning",
         "papers": [
           "local-probe"
         ],
         "id": "learning-with-a-local-probe"
+      },
+      {
+        "title": "Quantum sensing",
+        "papers": [
+          "sensor-networks"
+        ],
+        "id": "quantum-sensing"
+      },
+      {
+        "title": "Quantum state characterization",
+        "papers": [
+          "coherence"
+        ],
+        "id": "quantum-state-characterization"
       }
     ],
-    "intro": "An experiment gives us measurement outcomes, while the interactions that produced them may be unknown. I study how much we can learn about those interactions when we can control and measure only a small part of the system."
+    "intro": "What can measurement data tell us about a quantum system? I study how to identify the interactions that govern its dynamics and characterize the states it produces. In quantum sensing, I ask how precisely we can estimate a physical quantity from those measurements."
   },
   {
     "id": "related",

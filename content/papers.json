@@ -1,5 +1,14 @@
 [
   {
+    "id": "sensor-networks",
+    "title": "Optimal multifunction estimation in quantum sensor networks",
+    "authors": "L. O. Conlon†, E. Abbasgholinejad, Z.-Y. Wei, J. Bringewatt, A. V. Gorshkov",
+    "venue": "arXiv:2612.27374",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.27374",
+    "figure": "sensor-network.png"
+  },
+  {
     "id": "media",
     "title": "Quantum-inspired media data processing",
     "authors": "D. J. Spencer†, Z.-Y. Wei†, X.-H. Yu, Z. Liu, A. V. Gorshkov",
@@ -21,6 +30,10 @@
       {
         "label": "QLab News",
         "url": "https://qlab.umd.edu/news/160"
+      },
+      {
+        "label": "UMD seminar",
+        "url": "https://talks.cs.umd.edu/talks/4772"
       }
     ],
     "theory": "channels"
@@ -47,6 +60,10 @@
       {
         "label": "Accepted talk, QIP 2027",
         "url": "https://qipconference.org/2027/accepted-papers/#:~:text=Ordering-Aware%20Theory%20of%20Trotter%20Error"
+      },
+      {
+        "label": "APS Global Physics Summit 2027 · Invited talk",
+        "url": "https://summit.aps.org/smt/2027/events/SMT-U75/7"
       }
     ]
   },

@@ -137,11 +137,11 @@ def homepage():
         panels.append(f'<section class="work-row" data-theme="{group["id"]}"><h3>{step_label(group)}{title}</h3><ul>{"".join(entries)}</ul></section>')
     return f'''<section class="profile"><img src="portrait.webp" alt="Zhi-Yuan Wei" width="1176" height="1500">
 <div><h1>Zhi-Yuan Wei <span lang="zh">魏志远</span></h1>
-<p>I develop theory and algorithms for quantum simulation. I work with Alexey Gorshkov at JQI and QuICS at the University of Maryland. I also go by Julian.</p>
+<p>I develop theory and algorithms for quantum simulation. I’m a postdoctoral associate at the University of Maryland, where I work with Alexey Gorshkov at the Joint Quantum Institute (JQI) and the Joint Center for Quantum Information and Computer Science (QuICS). I also go by Julian.</p>
 
 <p>I did my PhD with Ignacio Cirac at the Max Planck Institute of Quantum Optics and the Technical University of Munich.</p>
 <p class="contact">{link(email,"zywei@umd.edu")} · {link(scholar,"Google Scholar")} · {link("https://www.linkedin.com/in/zhi-yuan-wei-049ba6ab/","LinkedIn")} · {link("cv.pdf","CV (PDF)")} · {link("#news","News")}</p></div></section>
-<section id="news"><h2>News</h2>{updates([item for item in news if item.get("home")])}<details class="news-history"><summary>More updates</summary>{updates([item for item in news if not item.get("home")])}</details></section>
+<section id="news"><h2>Selected news</h2>{updates([item for item in news if item.get("home")])}<details class="news-history"><summary>More updates</summary>{updates([item for item in news if not item.get("home")])}</details></section>
 <section class="core-question"><h2>How can we design more efficient quantum simulations?</h2>
 <p>A quantum simulator uses one controllable quantum system to study another. It lets us follow dynamics that are difficult to calculate on a classical computer. On today’s devices, noise limits how far we can follow that evolution, making efficient simulation design essential.</p>
 <p>I develop theory and design algorithms for the full quantum simulation workflow. My goal is to make quantum simulations <strong>more efficient, reliable, and intelligent</strong>.</p>
@@ -150,6 +150,65 @@ def homepage():
 </section>
 <section id="selected"><h2>Selected work</h2>{AUTHOR_KEY}{"".join(panels)}</section>
 '''
+
+
+def activities():
+    award_url = "https://www.jqi.umd.edu/news/jqi-researchers-win-umds-quantum-technology-invention-year"
+    return f'''<div class="activities">
+<h1>Academic activities</h1>
+<h2 id="funding">Research funding</h2>
+<p>I am the principal investigator on three seed grants at the University of Maryland.</p>
+<dl>
+<dt>2027</dt><dd>Institute for Robust Quantum Simulation (RQS) · Two seed awards of $8,000 each</dd>
+<dt>2026</dt><dd>Joint Center for Quantum Information and Computer Science (QuICS) · $25,000 seed grant</dd>
+</dl>
+<h2>Invited colloquia and seminars</h2>
+<dl class="venues">
+<dt>Dec 2026</dt><dd><span>University of Rhode Island (colloquium)</span><span>Infleqtion</span></dd>
+<dt>Nov 2026</dt><dd><span>Google Quantum AI</span></dd>
+<dt>Oct 2026</dt><dd><span>University of Chicago</span></dd>
+<dt>Jul 2026</dt><dd><span>Harvard University</span></dd>
+<dt>Apr 2026</dt><dd><span>Princeton University</span><span>University of California, Santa Barbara</span><span>IQM Quantum Computers</span><span>Stony Brook University</span></dd>
+<dt>Mar 2026</dt><dd><span>University of Colorado Boulder</span><span>Quantinuum</span></dd>
+<dt>Apr 2025</dt><dd><span>Virginia Tech</span></dd>
+<dt>Mar 2025</dt><dd><span>Caltech</span></dd>
+<dt>Oct 2024</dt><dd><span>JQI–QuICS–CMTC Friday Quantum Seminar, Maryland</span></dd>
+<dt>Sep 2024</dt><dd><span>Leiden University</span></dd>
+<dt>Jul 2024</dt><dd><span>Tsinghua University</span></dd>
+<dt>May 2024</dt><dd><span>Niels Bohr Institute</span></dd>
+<dt>Nov 2023</dt><dd><span>Freie Universität Berlin</span></dd>
+<dt>Aug 2023</dt><dd><span>Tsinghua University</span><span>Institute of Physics, Beijing</span></dd>
+<dt>Jan 2023</dt><dd><span>Harvard University</span><span>QuEra Computing</span></dd>
+<dt>Nov 2022</dt><dd><span>LMU Munich</span></dd>
+<dt>Nov 2021</dt><dd><span>Perimeter Institute</span></dd>
+</dl>
+<h2>Conference and workshop talks</h2>
+<dl class="venues">
+<dt>2021–26</dt><dd><span>APS March Meeting / Global Physics Summit</span></dd>
+<dt>May 2026</dt><dd><span>UMBC Workshop on Natural and Engineered Complex Quantum Systems</span><span>National Quantum Laboratory (QLab) Meeting</span></dd>
+<dt>Jun 2024</dt><dd><span>Cal-Bay Quantum School</span></dd>
+<dt>May 2024</dt><dd><span>QUANTUMatter International Conference</span></dd>
+<dt>Apr 2022</dt><dd><span>Quantum Alliance PhD Conference</span><span>Workshop on Simulating Quantum Many-Body Systems on NISQ Computers, MPI-PKS</span></dd>
+<dt>Mar 2021</dt><dd><span>ICFO–IMPRS Joint Workshop</span></dd>
+<dt>Dec 2020</dt><dd><span>WE-Heraeus Seminar on Exploring Quantum Many-Body Systems with Ultracold Atoms and Molecules</span></dd>
+</dl>
+<h2>Mentoring</h2>
+<p>I’ve mentored or co-mentored 17 junior researchers on individual projects, including 12 at the University of Maryland. The other projects involved researchers at MIT, Peking University, Sun Yat-sen University and CSIC in Spain.</p>
+<h2>Selected academic service</h2>
+<dl class="service">
+<dt>Grant review</dt><dd>Austrian Science Fund (FWF), <i>Principal Investigator Projects</i> (2025)</dd>
+<dt>Conference referee</dt><dd>QIP 2027 and QCTiP 2025</dd>
+<dt>Journal referee</dt><dd><i>Physical Review X</i>, <i>Physical Review Letters</i>, <i>PRX Quantum</i> and <i>Quantum</i></dd>
+<dt>Co-organizer</dt><dd>RQS Summer School (2026) and JQI–QuICS–CMTC Friday Quantum Seminar (2025–26)</dd>
+<dt>Discussion leader</dt><dd>Gordon Research Seminar on Quantum Science (2026)</dd>
+<dt>Session chair</dt><dd>APS Global Physics Summit (2025, 2026)</dd>
+</dl>
+<h2>Selected honors</h2>
+<dl>
+<dt>2026</dt><dd>Our team received the {link(award_url, "University of Maryland Invention of the Year Award (quantum category)")} for TOPAI, a photonic architecture for optical computing and AI.</dd>
+<dt>2019</dt><dd>Selected as a young scientist for the 69th Lindau Nobel Laureate Meeting.</dd>
+</dl>
+</div>'''
 
 
 def research():
@@ -166,7 +225,7 @@ def research():
             sections.append('<span id="noise"></span>')
         intro = f'<p class="theme-intro">{escape(group["intro"])}</p>' if "intro" in group else ""
         sections.append(f'<section class="group research-theme" data-theme="{group["id"]}" id="{group["id"]}"><h2>{step_label(group)}{escape(group["title"])}</h2>{intro}{"".join(topics)}</section>')
-    return f'<script defer src="../research.js"></script><h1>Research</h1><p class="research-intro">I develop theory and algorithms for quantum simulation. My research is organized around the stages of a simulation, from preparing a quantum state to learning from measurement data.</p><p>My publication list is on {link(scholar, "Google Scholar")}. Here I group my papers by research topic.</p>{research_directory()}{AUTHOR_KEY}'  + ''.join(sections)
+    return f'<script defer src="../research.js"></script><h1>Research</h1><p class="research-intro">My research spans the full quantum simulation workflow. The four sections below follow a simulation from the preparation of the initial state to the interpretation of measurement data.</p><p>My publication list is on {link(scholar, "Google Scholar")}. You can also {link("../publications/index.html", "browse by year")}.</p>{research_directory()}{AUTHOR_KEY}'  + ''.join(sections)
 
 
 def publications():
@@ -197,14 +256,14 @@ def publications():
 def page(slug, title, body):
     base = "../" if slug else ""
     nav = []
-    for key in ["", "research"]:
+    for key in ["", "research", "activities"]:
         active = ' aria-current="page"' if key == slug else ""
         href = f"{base}{key}/index.html" if key else f"{base}index.html"
         nav.append(f'<a href="{href}"{active}>{key.title() or "Home"}</a>')
     nav.append(link(base+"cv.pdf","CV (PDF)"))
     # Every page shares the same header: name on the left, navigation on the right.
     brand = link(base+"index.html", "Zhi-Yuan Wei", "brand")
-    desc = "Research by Zhi-Yuan (Julian) Wei on quantum state preparation, Hamiltonian dynamics, measurement, and noise."
+    desc = "Zhi-Yuan (Julian) Wei’s research on quantum simulation, from state preparation and quantum dynamics to measurement, noise, and inference from data."
     html = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} · Zhi-Yuan Wei</title><meta name="description" content="{desc}"><link rel="stylesheet" href="{base}style.css"></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="bar">{brand}<nav aria-label="Main navigation">{''.join(nav)}</nav></div></header>
@@ -218,6 +277,7 @@ def build():
     shutil.copytree(ROOT / "public", OUT, dirs_exist_ok=True)
     page("", "Quantum many-body research", homepage())
     page("research", "Research", research())
+    page("activities", "Academic activities", activities())
     page("publications", "Publications", publications())
     # Preserve existing news links after moving news into the homepage.
     news_dir = OUT / "news"

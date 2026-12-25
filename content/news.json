@@ -1,10 +1,21 @@
 [
   {
-    "date": "Nov 2026",
-    "title": "Our paper on how gate ordering affects Trotter error was accepted for a talk at QIP 2027.",
+    "date": "Dec 2026",
+    "title": "Two of our projects received RQS Seed Awards for 2027.",
     "home": true,
-    "inline_label": "QIP 2027",
-    "inline_url": "https://qipconference.org/2027/accepted-papers/#:~:text=Ordering-Aware%20Theory%20of%20Trotter%20Error"
+    "inline_label": "RQS Seed Awards",
+    "inline_url": "activities/index.html#funding"
+  },
+  {
+    "date": "2027",
+    "title": "Our paper on gate ordering and Trotter error was accepted for a talk at QIP 2027 and will be featured in an invited talk at the 2027 APS Global Physics Summit.",
+    "home": true,
+    "inline_label": "gate ordering and Trotter error",
+    "inline_url": "research/index.html#project-trotter"
+  },
+  {
+    "date": "Dec 2026",
+    "title": "I gave a colloquium at the University of Rhode Island and an invited talk at Infleqtion."
   },
   {
     "date": "Dec 2026",

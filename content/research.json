@@ -1,5 +1,18 @@
 [
   {
+    "id": "sensor-networks",
+    "title": "Optimal multifunction estimation in quantum sensor networks",
+    "group": "learning",
+    "paragraphs": [
+      "A sensor network might need to measure both the sum and the difference of two unknown parameters. The best probe for one quantity may be a poor choice for the other. How precisely can we estimate both from the same data?",
+      "We studied this question for multiple functions of the parameters of a noiseless, time-independent Hamiltonian. Near a known operating point, we showed that controlling the sensors during the evolution cannot improve the best achievable precision. We developed a semidefinite program that finds the optimum for locally unbiased estimators and gives a probe state and measurement that attain it."
+    ],
+    "figures": [
+      "sensor-network.png"
+    ],
+    "caption": "In the two-qubit example in Eq. (86), we use a Bell state as the probe. At θ₁ = θ₂ = 0, the same measurement can attain the precision bounds for both the sum and the difference."
+  },
+  {
     "id": "peps",
     "group": "prepare",
     "title": "Sequential generation of projected entangled-pair states",
@@ -274,7 +287,7 @@
   },
   {
     "id": "coherence",
-    "group": "measure",
+    "group": "learning",
     "title": "Directly measuring the degree of quantum coherence using the interference fringes",
     "paragraphs": [
       "We develop a method to measure quantum coherence directly using its most essential behavior—the interference fringes. The ancilla states are mixed into the target state with various ratios, and the minimal ratio that makes the interference fringes of the “mixed state” vanish is taken as the quantity of coherence. We also use the witness observable to witness coherence, and the optimal witness constitutes another direct method to measure coherence. For comparison, we perform tomography and calculate the L1 norm of coherence, which coincides with the results of the other two methods in our situation and shows the effectiveness of our method."

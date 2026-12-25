@@ -4,3 +4,5 @@ __pycache__/
 
 .claude/
 HANDOFF.md
+
+/local-backups/
